@@ -1,5 +1,7 @@
 # VidREAL 🚀
 
+> 🌐 **Live:** [https://vidreal.onrender.com](https://vidreal.onrender.com) · 📦 **Repo:** [github.com/igmeet/vidreal](https://github.com/igmeet/vidreal)
+
 A full-stack **language-exchange** app — chat, video calls, friend requests and onboarding, built with the MERN stack + [Stream](https://getstream.io) for real-time chat & calls.
 
 > React (Vite) · Express · MongoDB Atlas · Stream Chat/Video · TanStack Query · Tailwind + daisyUI
